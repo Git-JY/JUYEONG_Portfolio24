@@ -11,7 +11,7 @@
             "name": "라이온 힐",
             "use": "JAVASCRIPT",
             "date": "2023/7/31 ~ 8/31",
-            "url": "https://git-jy.github.io/LionHill/index.html",
+            "url": "https://github.com/Git-JY/LionHill/blob/main/README.md",
             "img": "./img/LionHill.jpg"
         }
 
@@ -21,7 +21,7 @@
             "name": "식물과 함께",
             "use": "NEXT.JS",
             "date": "2023/10/5 ~ 10/28",
-            "url": "https://next-project-amongst-flora.vercel.app/",
+            "url": "https://github.com/Git-JY/nextProject_amongstFlora/blob/main/README.md",
             "img": "./img/af.jpg"
         },
         {
@@ -88,7 +88,7 @@
             "name": "식물과 함께",
             "use": "NEXT.JS",
             "date": "2023/10/5 ~ 10/28",
-            "url": "https://next-project-amongst-flora.vercel.app/",
+            "url": "https://github.com/Git-JY/nextProject_amongstFlora/blob/main/README.md",
             "img": "./img/af.jpg"
         },
         {
@@ -102,7 +102,7 @@
             "name": "라이온 힐",
             "use": "JAVASCRIPT",
             "date": "2023/7/31 ~ 8/31",
-            "url": "https://git-jy.github.io/LionHill/index.html",
+            "url": "https://github.com/Git-JY/LionHill/blob/main/README.md",
             "img": "./img/LionHill.jpg"
         }
     ]
