@@ -53,6 +53,13 @@
             "date": "2024/10/7 ~ 10/19",
             "url": "https://github.com/Git-JY/JUYEONG_Portfolio24/blob/main/README.md",
             "img": "./img/portfolio2.jpg"
+        },
+                {
+            "name": "컴포넌트 정리script",
+            "use": "node.JS",
+            "date": "2026/7/28 ~ 7/29",
+            "url": "https://github.com/Git-JY/auto-organize-components/blob/main/README.md",
+            "img": "./img/auto-organize-components.jpg"
         }
     ],
     "all": [
@@ -83,6 +90,13 @@
             "date": "2024/10/7 ~ 10/19",
             "url": "https://github.com/Git-JY/JUYEONG_Portfolio24/blob/main/README.md",
             "img": "./img/portfolio2.jpg"
+        },
+        {
+            "name": "컴포넌트 정리script",
+            "use": "node.JS",
+            "date": "2026/7/28 ~ 7/29",
+            "url": "https://github.com/Git-JY/auto-organize-components/blob/main/README.md",
+            "img": "./img/auto-organize-components.jpg"
         },
         {
             "name": "식물과 함께",
